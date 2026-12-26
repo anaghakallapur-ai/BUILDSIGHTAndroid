@@ -1,4 +1,4 @@
-"""Geometry-only point cloud registration and deviation analysis."""
+git clone https://github.com/USERNAME/REPO-NAME.git"""Geometry-only point cloud registration and deviation analysis."""
 from pathlib import Path
 
 import numpy as np
